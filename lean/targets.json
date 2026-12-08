@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-022906-C9A5-JoshiRustFibonacciMAPFirstStartConjecture319",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $F_0=0$, $F_1=1$ and $F_{m+2}=F_{m+1}+F_m$. Let $f=010010100100101\\ldots$ be the zero-indexed Fibonacci word, the fixed point of the substitution $0\\mapsto01$, $1\\mapsto0$.\n\nFor each positive integer $d$, let $A(d)$ be the greatest positive integer $\\ell$ such that $f_j=f_{j+d}=\\cdots=f_{j+(\\ell-1)d}$ for some $j\\ge0$, allowing either symbol. Let $i(d)$ be the least $j\\ge0$ at which a progression of length $A(d)$ starts.\n\nProve or disprove that for every integer $n\\ge1$,\n$$i(F_{2n+1})=F_{2n+3}-2,\\qquad i(F_{2n})=F_{4n}-1.$$",
+          "title": "Joshi and Rust’s Conjecture 3.19 on the First Longest Monochromatic Progressions at Fibonacci Differences",
+          "value": "The formulas locate the earliest witness to the maximum length at every Fibonacci difference. The two index parities produce shifts in opposite directions in the golden rotation, with different first-return indices."
+        },
+        "zh": {
+          "statement": "令 $F_0=0$、$F_1=1$，且 $F_{m+2}=F_{m+1}+F_m$。令 $f=010010100100101\\ldots$ 为从零编号的斐波那契词，即替换 $0\\mapsto01$、$1\\mapsto0$ 的不动点。\n\n对每个正整数 $d$，令 $A(d)$ 为使某个 $j\\ge0$ 满足 $f_j=f_{j+d}=\\cdots=f_{j+(\\ell-1)d}$ 的最大正整数 $\\ell$，两个符号均可作为公共值。令 $i(d)$ 为长度恰为 $A(d)$ 的等差数列的最小起点 $j\\ge0$。\n\n证明或否证对每个整数 $n\\ge1$ 均有\n$$i(F_{2n+1})=F_{2n+3}-2,\\qquad i(F_{2n})=F_{4n}-1.$$",
+          "title": "Joshi 与 Rust 猜想 3.19：斐波那契公差下最长单色等差数列的最早起点",
+          "value": "这两式给出每个斐波那契公差下达到最大长度的最早起点。编号的两种奇偶性对应黄金旋转中方向相反的位移，因而得到不同的首次返回编号。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Gandhar Joshi",
+          "Dan Rust"
+        ],
+        "locator": "arXiv:2501.05830v2, §3.4.2, p. 12, Conjecture 3.19.",
+        "path": "README.md",
+        "prior_credit": "Joshi and Rust formulate the two starting-position identities and report experimental evidence from Walnut. Their Corollary 4.9 computes the maximum lengths at Fibonacci differences. Joshi’s OEIS A364648 comment makes the positive index range explicit. The pinned TrureTuring declaration D5.S1.Words.FibonacciMapFirstStart.result proves both identities.",
+        "revision": "566b57db7d8c41980144437f986b3218e7c33165",
+        "sha256": "f067d800df50bbf437f93c690c3b63bc3a4e92de238775def1a5c067d62316dc"
+      },
+      "state": "preparing",
+      "target_digest": "1dfc468333dbd681675ea4d26a0018e7f4f1688e33ba5692c6d975776f4dbfa1"
+    }
+  }
 }
